@@ -2,8 +2,8 @@
   <html>
     <body>
         <head>
+ <meta charset="UTF-8">
   <meta name="robots" content="noindex, nofollow">
-  <title>Prueba lista</title>
 
   <h1>PRIMERA PRUEBA</h1>
   <h4>LISTA DE LA COMPRA</h4>
@@ -20,4 +20,5 @@
     <button>Hecho</button>
     </body>
   </html>
+
       
